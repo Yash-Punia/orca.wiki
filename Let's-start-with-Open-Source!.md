@@ -1,4 +1,6 @@
-# Welcome to Orca - Open Repository for CSS Artworks 
+**Welcome to Orca**
+
+Open Repository for CSS Artworks 
 
 This is a complete beginner guide for someone who just knows basic web development and wants to start with open source but don't know where to begin. There is a [brief quickstart guide](https://github.com/Yash-Punia/orca/blob/main/CONTRIBUTING.md) for novice developers who just want to dive in and create pull requests. From here on out, I am assuming you've little to no knowledge of open source and development as a whole. The guide is made super simple to read, grasp and implement.
 
