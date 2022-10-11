@@ -1,4 +1,10 @@
-Welcome to the orca wiki! This is a step by step guide on how to contribute to orca. Furthermore, its a step towards understanding how contributing to open source repositories work in general. It will contain code snippets, external links, and almost every resource that will help you be a better developer. The guide will be very detailed having no prerequisite knowledge of any sorts. Basic programming skill is always appreciated though before you start. But that's enough, let's start!
+**Welcome to Orca**
+
+Open Repository for CSS Artworks 
+
+This is a complete beginner guide for someone who just knows basic web development and wants to start with open source but don't know where to begin. There is a [brief quickstart guide](https://github.com/Yash-Punia/orca/blob/main/CONTRIBUTING.md) for novice developers who just want to dive in and create pull requests. From here on out, I am assuming you've little to no knowledge of open source and development as a whole. The guide is made super simple to read, grasp and implement.
+
+If you're still reading this, congratulations you've already mastered an important step for open source - reading thoroughly. Be it a guide like this, installation setup, contributing rules, bugfixes, errors etc., reading all the resources properly will put you at a greater edge towards understanding everything and also execute code painlessly. There have been instances where I could have saved precious time (literally hours ⏲️) if I just read things properly.
 
 ## What will we be doing?
 
