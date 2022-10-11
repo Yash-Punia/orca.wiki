@@ -9,7 +9,7 @@ If you're still reading this, congratulations you've already mastered an importa
 By the end of the guide, you would have created your own pull requesting and we would be in discussion regarding any further improvements, or I would have just merged your PR if everything's all well.
 
 In my experience overtime, I've found that there's a basic pattern or methodology to follow when you are developing for open source projects as follows -
-- Setting up the project on your Local System
+- [Setting up the project on your Local System](https://github.com/Yash-Punia/orca/wiki/Setting-up-Orca)
 - Understanding Codebase and running/testing
 - Writing the Code
 - Git Workflow
