@@ -1,0 +1,30 @@
+Welcome to the orca wiki! This is a step by step guide on how to contribute to orca. Furthermore, its a step towards understanding how contributing to open source repositories work in general. It will contain code snippets, external links, and almost every resource that will help you be a better developer. The guide will be very detailed having no prerequisite knowledge of any sorts. Basic programming skill is always appreciated though before you start. But that's enough, let's start!
+
+## What will we be doing?
+
+By the end of the guide, you would have created your own pull requesting and we would be in discussion regarding any further improvements, or I would have just merged your PR if everything's all well.
+
+In my experience overtime, I've found that there's a basic pattern or methodology to follow when you are developing for open source projects as follows -
+- Setting up the project on your Local System
+- Understanding Codebase and running/testing
+- Writing the Code
+- Git Workflow
+- Creating Pull Request
+
+I'll be explaining each and every step keeping in mind the orca project and we'll be creating a new button component from scratch. 
+
+## Tech Stack
+
+We will be using Svelte framework to create our component. One key thing I've noticed over the years and from many people is that they often try projects which they have previous knowledge of. Knowing about a framework or language before working on it certainly gives you an edge, but working on a new framework is the best way to learn it (learn by doing principle). Its all about starting off with a problem, and learn to solve the problem. Remember that internet is a big resource!
+
+### Svelte and SvelteKit
+Back to svelte, its best to study some svelte on your own. By study I mean just to go over the docs and example code to see how everything works in svelte and how it compares to existing technology (like React). We are using something called SvelteKit, where Svelte is a web framework (like ReactJS) and SvelteKit is built on top of Svelte (like NextJS). Whenever you see a new term you don't understand, I highly recommend google that out and spend 5 minutes just to know what is it and get the overall context. This habit will really help you out in the long run. 
+
+### Tailwind CSS
+Tailwind is a CSS library of utility classes which has been my favorite styling tech to work with. It has increased my efficiency as a developer a lot. Although some people don't like working with Tailwind much since it makes the HTML markup verbose, but it has its own benefits which are realized when you start working with it. 
+
+Although any knowledge of the above frameworks is not required beforehand, basic knowledge of HTML, CSS, and Javascript is really appreciated otherwise you can feel a little blank. You can learn about them through either Youtube videos, online courses, or my personal favorite way to learn - make a todo list project with only html, css and js. 
+
+Let's start with setting up the project on your local system! 
+
+P.S. Any typos and/or suggestions highly appreciated! 
