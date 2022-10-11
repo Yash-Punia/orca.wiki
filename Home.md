@@ -10,10 +10,10 @@ By the end of the guide, you would have created your own pull requesting and we 
 
 In my experience overtime, I've found that there's a basic pattern or methodology to follow when you are developing for open source projects as follows -
 - [Setting up the project on your Local System](https://github.com/Yash-Punia/orca/wiki/Setting-up-Orca)
-- Understanding Codebase and running/testing
-- Writing the Code
-- Git Workflow
-- Creating Pull Request
+- [Understanding Codebase and running/testing](https://github.com/Yash-Punia/orca/wiki/Understanding-Orca-and-running-it-locally)
+- [Writing the Code](https://github.com/Yash-Punia/orca/wiki/Writing-Code)
+- [Git Workflow](https://github.com/Yash-Punia/orca/wiki/Git-Workflow)
+- [Creating Pull Request](https://github.com/Yash-Punia/orca/wiki/Creating-a-Pull-Request)
 
 I'll be explaining each and every step keeping in mind the orca project and we'll be creating a new button component from scratch. 
 
